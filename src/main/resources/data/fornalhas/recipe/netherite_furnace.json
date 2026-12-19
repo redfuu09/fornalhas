@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NFN",
+    "NBN"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "F": "fornalhas:diamond_furnace",
+    "B": "minecraft:beacon"
+  },
+  "result": {
+    "id": "fornalhas:netherite_furnace"
+  }
+}

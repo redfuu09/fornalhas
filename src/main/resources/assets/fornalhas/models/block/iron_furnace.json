@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "fornalhas:block/iron_furnace_top",
+    "front": "fornalhas:block/iron_furnace_front",
+    "side": "fornalhas:block/iron_furnace_side"
+  }
+}

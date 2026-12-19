@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "fornalhas:iron_furnace"
+    },
+    "title": {
+      "translate": "advancement.fornalhas.iron"
+    },
+    "description": {
+      "translate": "advancement.fornalhas.iron.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fornalhas:iron_furnace"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "fornalhas:root"
+}

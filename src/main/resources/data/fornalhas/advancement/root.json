@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "fornalhas:copper_furnace"
+    },
+    "title": {
+      "translate": "advancement.fornalhas.root"
+    },
+    "description": {
+      "translate": "advancement.fornalhas.root.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "minecraft:block/furnace_front_on"
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fornalhas:copper_furnace"
+          }
+        ]
+      }
+    }
+  }
+}

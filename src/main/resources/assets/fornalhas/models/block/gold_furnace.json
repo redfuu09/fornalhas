@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "fornalhas:block/gold_furnace_top",
+    "front": "fornalhas:block/gold_furnace_front",
+    "side": "fornalhas:block/gold_furnace_side"
+  }
+}

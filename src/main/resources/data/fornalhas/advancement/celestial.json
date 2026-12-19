@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "fornalhas:celestial_furnace"
+    },
+    "title": {
+      "translate": "advancement.fornalhas.celestial"
+    },
+    "description": {
+      "translate": "advancement.fornalhas.celestial.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fornalhas:celestial_furnace"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "fornalhas:netherite"
+}

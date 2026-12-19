@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "fornalhas:netherite_furnace"
+    },
+    "title": {
+      "translate": "advancement.fornalhas.netherite"
+    },
+    "description": {
+      "translate": "advancement.fornalhas.netherite.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fornalhas:netherite_furnace"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "fornalhas:diamond"
+}

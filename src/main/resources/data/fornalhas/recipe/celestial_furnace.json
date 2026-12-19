@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SES",
+    "NFN",
+    "SBS"
+  ],
+  "key": {
+    "S": "minecraft:nether_star",
+    "E": "minecraft:elytra",
+    "N": "minecraft:netherite_block",
+    "F": "fornalhas:netherite_furnace",
+    "B": "minecraft:beacon"
+  },
+  "result": {
+    "id": "fornalhas:celestial_furnace"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "burn_copper": {
+    "sounds": [
+      {
+        "name": "fornalhas:burn_copper"
+      }
+    ]
+  },
+  "burn_iron": {
+    "sounds": [
+      {
+        "name": "fornalhas:burn_iron"
+      }
+    ]
+  },
+  "burn_gold": {
+    "sounds": [
+      {
+        "name": "fornalhas:burn_gold"
+      }
+    ]
+  },
+  "burn_diamond": {
+    "sounds": [
+      {
+        "name": "fornalhas:burn_diamond"
+      }
+    ]
+  },
+  "burn_netherite": {
+    "sounds": [
+      {
+        "name": "fornalhas:burn_netherite"
+      }
+    ]
+  },
+  "burn_celestial": {
+    "sounds": [
+      {
+        "name": "fornalhas:burn_celestial"
+      }
+    ]
+  }
+}

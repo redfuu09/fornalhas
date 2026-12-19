@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "fornalhas:diamond_furnace"
+    },
+    "title": {
+      "translate": "advancement.fornalhas.diamond"
+    },
+    "description": {
+      "translate": "advancement.fornalhas.diamond.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fornalhas:diamond_furnace"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "fornalhas:gold"
+}

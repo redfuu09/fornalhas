@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "IFI",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_block",
+    "F": "fornalhas:copper_furnace"
+  },
+  "result": {
+    "id": "fornalhas:iron_furnace"
+  }
+}
